@@ -1,0 +1,29 @@
+Core KPIs
+
+1. Total Sales
+Formula:
+Sum(Total_Sales)
+
+2. Total Orders
+Formula:
+Count(Order_ID)
+
+3. Average Order Value
+Formula:
+Average(Total_Sales)
+
+4. Total Customers
+Formula:
+Distinct Count(Customer_ID)
+
+5. Total Quantity Sold
+Formula:
+Sum(Quantity)
+
+Business Purpose
+
+• Measure company revenue
+• Track customer purchasing behavior
+• Identify best-selling products
+• Compare city-wise performance
+• Support business decision making
